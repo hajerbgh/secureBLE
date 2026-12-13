@@ -1,4 +1,4 @@
-# Projet 4 – Système IoT sécurisé en BLE
+# Projet  – Système IoT sécurisé en BLE
 
 Chaîne de communication sécurisée entre un **capteur ESP32** et une **passerelle PC Windows** via Bluetooth Low Energy. Le capteur mesure une valeur tactile et l'envoie chiffrée ; la passerelle vérifie l'intégrité, bloque les rejeux, déchiffre et affiche la donnée.
 
